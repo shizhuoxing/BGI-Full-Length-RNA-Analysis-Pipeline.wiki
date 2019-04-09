@@ -1,1 +1,1 @@
-test
+As we knows, PacBio SMRT cell contain about one million ZMW, generally each ZMW product one effective transcript, theoretically, we can maximumly get one million transcript in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we juest can get about 0.2~0.3 million transcript in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.
