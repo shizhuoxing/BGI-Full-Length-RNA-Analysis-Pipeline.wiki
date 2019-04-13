@@ -7,7 +7,6 @@ Here, we provide a innovated and patented library construction protocol, this ca
 
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/yield.png)
 
-# MTZL performance
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/gene_expression_correlation.png)
 
 # Full length polyA tail detection
