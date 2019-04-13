@@ -7,17 +7,16 @@ What improve MTZL protocol for gene and isoform level quantification.
 # MTZL protocol in detail
 As we knows, PacBio SMRT cell contain about one million ZMW, generally each ZMW product one effective transcript, theoretically, we can maximumly get one million transcript in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we juest can get about 0.2~0.3 million transcript in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.   
 Here, we provide a innovated and patented library construction protocol, this can sequenceing multi-transcripts in one ZMW, it is can up to yield ~1 million full-length transcripts in one SMRT cell using V2.1 chemistry, BGI in house test we already can yield ~2.6 million high quality full-length transcripts in one SMRT cell using V3.0 chemistry. This is an exciting results for PacBio IsoSeq user we belive.   
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/QQ%E6%88%AA%E5%9B%BE20190410012503.jpg)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/)
 
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/yield.png)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/image/yield.png)
 
 # MTZL protocol gene and isoforms level quantification performance
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/gene_expression_correlation.png)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/gene_expression_correlation.png)
 # full length polyA tail detection library construction protocol
 PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA can be detected
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/full_polya_protocol.png)
 We developed a new protocol can detected full-length polyA tail
-
-
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/polya_length_plot.png)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/polya_length_plot.png)
 AS above figure show that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
 # Interpretation for analysis result in this pipeline
