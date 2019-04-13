@@ -9,7 +9,7 @@ As we knows, PacBio SMRT cell contain about one million ZMW, generally each ZMW 
 Here, we provide a innovated and patented library construction protocol, this can sequenceing multi-transcripts in one ZMW, it is can up to yield ~1 million full-length transcripts in one SMRT cell using V2.1 chemistry, BGI in house test we already can yield ~2.6 million high quality full-length transcripts in one SMRT cell using V3.0 chemistry. This is an exciting results for PacBio IsoSeq user we belive.   
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/)
 
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/image/yield.png)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/yield.png)
 
 # MTZL protocol gene and isoforms level quantification performance
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/gene_expression_correlation.png)
