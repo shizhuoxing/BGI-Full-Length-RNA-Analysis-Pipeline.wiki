@@ -7,12 +7,16 @@ Here, we provide a innovated and patented library construction protocol, this ca
 
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/yield.png)
 
-# MTZL protocol gene and isoforms level quantification performance
+# MTZL performance
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/gene_expression_correlation.png)
-# full length polyA tail detection library construction protocol
+
+# Full length polyA tail detection
+Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanylation at the downstream of poly(A) tail, implicating their generic roles in mRNA stability control. Full-length polyA tail is a potent tool to dissect dynamic control of mRNA turnover and translational control, and to discover unforeseen features of RNA cleavage and tailing.
+
 PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA can be detected
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/full_polya_protocol.png)
 We developed a new protocol can detected full-length polyA tail
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/polya_length_plot.png)
 AS above figure show that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
-# Interpretation for analysis result in this pipeline
+
+# Interpretation for analysis result
