@@ -21,8 +21,8 @@ We developed a new protocol can detected full-length polyA tail.
 AS above figure show that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
 
 # Interpretation for analysis result
-### step1 raw data stat
-Raw data stat produce PolymeraseReads and SubReads basic statics information and plot they read length distribution.
+### step1 get raw data statistics
+Raw data statistics produce PolymeraseReads and SubReads basic statics information and plot they read length distribution. Bleow is an example of statics table: 
 ```
 $ cat PolymeraseReads.stat.xls
 ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
@@ -32,6 +32,6 @@ $ cat SubReads.stat.xls
 ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
 SubReads         8749094	11.23	          80945	           1283.56	     1643
 ```
-`PolymeraseReads.length.pdf` `SubReads.length.pdf`
+After this step we can find tow pdf file `PolymeraseReads.length.pdf` `SubReads.length.pdf`, these look like shows in bleow: 
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/PolymeraseReads.length.png)
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/SubReads.length.png)
