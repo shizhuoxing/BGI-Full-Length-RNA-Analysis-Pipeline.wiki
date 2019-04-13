@@ -22,7 +22,8 @@ AS above figure show that PacBio official protocol just can detect median ~30bp 
 
 # Interpretation for analysis result
 ### step1 get raw data statistics
-Raw data statistics produce PolymeraseReads and SubReads basic statics information and plot they read length distribution. Bleow is an example of statics table: 
+Raw data statistics produce PolymeraseReads and SubReads basic statics information and plot they read length distribution.   
+Bleow is an example of statics table: 
 ```
 $ cat PolymeraseReads.stat.xls
 ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
