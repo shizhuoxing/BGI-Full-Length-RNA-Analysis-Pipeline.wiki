@@ -1,1 +1,0 @@
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/gene_expression_correlation.png)
