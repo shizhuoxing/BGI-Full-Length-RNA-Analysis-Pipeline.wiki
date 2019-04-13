@@ -12,7 +12,7 @@ Here, we provide a innovated and patented library construction protocol, this ca
 # Full length polyA tail detection
 Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanylation at the downstream of poly(A) tail, implicating their generic roles in mRNA stability control. Full-length polyA tail is a potent tool to dissect dynamic control of mRNA turnover and translational control, and to discover unforeseen features of RNA cleavage and tailing.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/tailseq.png)
-**(ref:TAIL-seq: genome-wide determination of poly(A) tail length and 3' end modifications. Chang H, Lim J, Ha M, Kim VN. Mol Cell. 2014 Mar 20;53(6):1044-52.)**   
+**(ref:TAIL-seq: genome-wide determination of poly(A) tail length and 3' end modifications. Chang H, Lim J, Ha M, Kim VN. Mol Cell. 2014 Mar 20; 53(6):1044-52.)**   
 
 PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA can be detected.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/full_polya_protocol.png)
