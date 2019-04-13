@@ -32,6 +32,6 @@ $ cat SubReads.stat.xls
 ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
 SubReads         8749094	11.23	          80945	           1283.56	     1643
 ```
-`PolymeraseReads.length.pdf` `Subreads.length.pdf`
+`PolymeraseReads.length.pdf` `SubReads.length.pdf`
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/PolymeraseReads.length.png)
-![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/Subreads.length.png)
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/SubReads.length.png)
