@@ -12,6 +12,7 @@ Here, we provide a innovated and patented library construction protocol, this ca
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/yield.png)
 
 # MTZL protocol gene and isoforms level quantification performance
+![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/gene_expression_correlation.png)
 # full length polyA tail detection library construction protocol
 PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA can be detected
 We developed a new protocol can detected full-length polyA tail
