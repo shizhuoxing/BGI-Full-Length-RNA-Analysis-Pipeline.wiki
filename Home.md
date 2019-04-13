@@ -21,3 +21,13 @@ We developed a new protocol can detected full-length polyA tail.
 AS above figure show that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
 
 # Interpretation for analysis result
+
+```
+$ cat PolymeraseReads.stat.xls
+ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
+PolymeraseReads  494390	        11.90	          125567	   24060.59	     48903
+
+$ cat SubReads.stat.xls
+ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
+SubReads         8749094	11.23	          80945	           1283.56	     1643
+```
