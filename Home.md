@@ -1,9 +1,5 @@
 Welcome to the Full-Length-RNA-Analysis-Best-Practice wiki!
 
-What different from PacBio official IsoSeq library construction protocol and BGI patented multi-transcripts in one ZMW library (MTZL) construction protocol.
-
-What improve MTZL protocol for gene and isoform level quantification.
-
 # MTZL protocol in detail
 As we knows, PacBio SMRT cell contain about one million ZMW, generally each ZMW product one effective transcript, theoretically, we can maximumly get one million transcript in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we juest can get about 0.2~0.3 million transcript in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.   
 Here, we provide a innovated and patented library construction protocol, this can sequenceing multi-transcripts in one ZMW, it is can up to yield ~1 million full-length transcripts in one SMRT cell using V2.1 chemistry, BGI in house test we already can yield ~2.6 million high quality full-length transcripts in one SMRT cell using V3.0 chemistry. This is an exciting results for PacBio IsoSeq user we belive.   
