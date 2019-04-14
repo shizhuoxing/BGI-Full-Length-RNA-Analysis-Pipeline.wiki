@@ -1,7 +1,7 @@
 Welcome to the Full-Length-RNA-Analysis-Best-Practice wiki!
 
 # MTZL protocol in detail
-As we know, PacBio SMRT cell contain about one million ZMW, generally each ZMW product one effective transcript, theoretically, we can maximumly get one million transcripts in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we just can get about 0.2~0.3 million transcripts in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.   
+As we know, PacBio SMRT cell contain about one million ZMW. In generally, each ZMW product one effective transcript, theoretically, we can maximumly get one million transcripts in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we just can get about 0.2~0.3 million transcripts in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.   
 Here, we provide an innovated and patented library construction protocol, which can sequence multi-transcripts in one ZMW. Specifically, it can yield up to ~1 million full-length transcripts in one SMRT cell using V2.1 chemistry, using V3.0 chemistry, we already can yield ~2.6 million high quality full-length transcripts in one SMRT cell. This is an exciting results for PacBio IsoSeq users we believe.   
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/MTZL_protocol.png)
 
@@ -14,11 +14,11 @@ Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanyl
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/tailseq.png)
 **(ref:TAIL-seq: genome-wide determination of poly(A) tail length and 3' end modifications. Chang H, Lim J, Ha M, Kim VN. Mol Cell. 2014 Mar 20; 53(6):1044-52.)**   
 
-PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA can be detected.
+PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA tail can be detected.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/full_polya_protocol.png)
 We developed a new protocol taht can detect full-length polyA tail.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/polya_length_plot.png)
-As above figure show that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
+As above figure shows that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
 
 # Interpretation for analysis result
 ### step1 get raw data statistics
