@@ -33,6 +33,6 @@ $ cat SubReads.stat.xls
 ReadsType        Total Reads    Total Base(GB)    MaxLength(bp)    MeanLength(bp)    N50 Length(bp)
 SubReads         8749094	11.23	          80945	           1283.56	     1643
 ```
-After this step we can find tow pdf file `PolymeraseReads.length.pdf` and `SubReads.length.pdf`, here is an example: 
+After this step we can find two pdf file `PolymeraseReads.length.pdf` and `SubReads.length.pdf`, here is an example: 
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/PolymeraseReads.length.png)
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/test/SubReads.length.png)
