@@ -1,13 +1,14 @@
 Welcome to the Full-Length-RNA-Analysis-Best-Practice wiki!
 
 # MTZL protocol in detail
-As we know, PacBio SMRT cell contain about one million ZMWs. In generally, each ZMW product one effective transcript, theoretically, we can maximumly get one million transcripts in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we just can get about 0.2~0.3 million transcripts in one SMRTcell, this is the major limit for its widespread use in gene and isoform level quantification.   
+As we know, PacBio SMRT cell contain about one million ZMWs. In generally, each ZMW product one effective transcript, theoretically, we can maximumly get one million transcripts in one SMRT cell, but in the real world, due to the loading efficiency and polymerase activity, we just can get about 0.2~0.3 million transcripts in one SMRT cell, this is the major limit for its widespread use in gene and isoform level quantification.   
 Here, we provide an innovated and patented library construction protocol, which can sequence multi-transcripts in one ZMW. Specifically, it can yield up to ~1 million full-length transcripts in one SMRT cell using V2.1 chemistry, using V3.0 chemistry, we already can yield ~2.6 million high quality full-length transcripts in one SMRT cell. This is an exciting results for PacBio IsoSeq users we believe.   
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/MTZL_protocol.png)
-
+As above figure shows, different from the official protocol, we using an unique experimental techniques to connect different transcripts molecules together to construction SMRTbell library for sequencing. After sequencing, we using specific bioinformatics tools to separate different transcripts molecules.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/yield.png)
-
+Above figure is an example we sequenced, this is an plant samples, we sequenced three times in this sample with difference library construction method. As the result shows that MTZL can yield ~2.6 million full-length transcripts in one SMRT cell with high gene and isoforms detection ratio comparable to NGS.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/gene_expression_correlation.png)
+Above figure show that MTZL VS NGS have 0.923 correlation rate in gene quantification, it's significantly higher than official protocol.
 
 # Full length polyA tail detection
 Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanylation at the downstream of poly(A) tail, implicate their generic roles in mRNA stability control. Full-length polyA tail is a potent tool to dissect dynamic control of mRNA turnover and translational control, and to discover unforeseen features of RNA cleavage and tailing.
@@ -16,7 +17,7 @@ Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanyl
 
 PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA tail can be detected.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/full_polya_protocol.png)
-We developed a new protocol taht can detect full-length polyA tail.
+We developed a new protocol that can detect full-length polyA tail.
 ![image](https://github.com/shizhuoxing/Full-Length-RNA-Analysis-Best-Practice/blob/master/image/polya_length_plot.png)
 As above figure shows that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
 
