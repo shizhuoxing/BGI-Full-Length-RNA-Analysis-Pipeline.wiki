@@ -20,4 +20,4 @@ PacBio official protocol use 27bp oligo dT primer. Theoretically, only ~30 polyA
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/full_polya_protocol.png)
 We developed a new protocol that can detect full-length polyA tail.
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/polya_length_plot.png)
-As above figure shows that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol is able to detect longer polyA tail.
+As above figure shows that PacBio official protocol just can detect median ~30bp polyA tail, in contrast, our new protocol able to detect longer polyA tail.
