@@ -5,10 +5,13 @@ As we know, PacBio Sequel SMRT cell contain about one million ZMWs. In generally
 Here, we provide an innovated and patented library construction protocol, which can sequence multi-transcripts in one ZMW via linking RNA isoforms. Specifically, it can yield up to ~2.5 million full-length transcripts in one Sequel SMRT cell using V3.0 chemistry.
 **On Sequel II system, using V2.0 chemistry, we already can yield ~15 million high quality full-length transcripts in one SMRT cell. We will plan to release and publish this data in near future.This is an exciting results for PacBio IsoSeq users we believe.**   
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/MTZL_protocol.png)
+
 As above figure shows, different from the official protocol, we using an unique experimental techniques to connect different transcripts molecules together to construction SMRTbell library for sequencing. After sequencing, we using specific bioinformatics tools to separate different transcripts molecules.
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/yield.png)
+
 Above figure is an example we sequenced, this is an plant samples, we sequenced three times in this sample with difference library construction method. As the result shows that IsoLink-seq can yield ~2.6 million full-length transcripts in one SMRT cell with high gene and isoforms detection ratio comparable to NGS.
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/gene_expression_correlation.png)
+
 Above figure show that IsoLink-seq VS NGS have 0.923 correlation rate in gene quantification, it's significantly higher than official protocol.
 
 # Full length polyA tail detection
