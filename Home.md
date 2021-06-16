@@ -7,9 +7,9 @@ Here, we provide an innovated and patented library construction protocol, which 
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/MTZL_protocol.png)
 As above figure shows, different from the official protocol, we using an unique experimental techniques to connect different transcripts molecules together to construction SMRTbell library for sequencing. After sequencing, we using specific bioinformatics tools to separate different transcripts molecules.
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/yield.png)
-Above figure is an example we sequenced, this is an plant samples, we sequenced three times in this sample with difference library construction method. As the result shows that MTZL can yield ~2.6 million full-length transcripts in one SMRT cell with high gene and isoforms detection ratio comparable to NGS.
+Above figure is an example we sequenced, this is an plant samples, we sequenced three times in this sample with difference library construction method. As the result shows that IsoLink-seq can yield ~2.6 million full-length transcripts in one SMRT cell with high gene and isoforms detection ratio comparable to NGS.
 ![image](https://github.com/shizhuoxing/BGI-Full-Length-RNA-Analysis-Pipeline/blob/master/image/gene_expression_correlation.png)
-Above figure show that MTZL VS NGS have 0.923 correlation rate in gene quantification, it's significantly higher than official protocol.
+Above figure show that IsoLink-seq VS NGS have 0.923 correlation rate in gene quantification, it's significantly higher than official protocol.
 
 # Full length polyA tail detection
 Poly(A) length correlates with mRNA half-life. Widespread uridylation and guanylation at the downstream of poly(A) tail, implicate their generic roles in mRNA stability control. Full-length polyA tail is a potent tool to dissect dynamic control of mRNA turnover and translational control, and to discover unforeseen features of RNA cleavage and tailing.
